@@ -29,34 +29,11 @@ https://neyamul-islam.vercel.app. Change them if the domain changes.
 
 ## Editing content
 
-All text, links, publications, projects, and credentials are in `src/data/content.js`.
-Components only render that file.
+All text, links, papers and projects are in `src/data/content.js`. `src/App.jsx` only renders that file.
 
-- Publications: `status` is `published`, `accepted`, or `submitted`. `venue: null` hides the
-  venue line. The hero paper counts are computed from this list.
-- Dashboard preview: put the PDF in `public/previews/` and set `previewPdf` for the IBM HR
-  project to its path (for example `/previews/ibm-hr-dashboard.pdf`). While it is `null`,
-  a marked placeholder is shown.
-- Photo: `public/profile.webp` is a background-removed cutout (transparent), so the page colour shows
-  through in both themes. Replace it with another transparent WebP or PNG of similar framing.
-- CV: replace `public/resume.pdf` (keep the file name).
-
-## Design system
-
-Tokens are CSS variables at the top of `src/styles.css` (`--bg`, `--surface`, `--fg`,
-`--muted`, `--rule`, `--accent`), with a separate dark palette under
-`:root[data-theme='dark']`. Type: Newsreader (headings, publication titles) and IBM Plex
-Sans (body, metadata).
-
-Theme: an inline script in `index.html` applies the stored or system theme before first
-paint. A stored choice exists only after the visitor uses the toggle.
-
-Motion: one page-load sequence in the hero, a slow scan line in the hero illustration,
-opacity-only section reveals, and publication expand/collapse. All of it is disabled under
-`prefers-reduced-motion`.
-
-## Email and WhatsApp buttons
-
-Two floating buttons (bottom-right, every page) open an email to `links.email` and a WhatsApp
-chat with `links.whatsappNumber` and a pre-filled greeting (`links.whatsappMessage`). All three
-values live in `src/data/content.js`; the Contact section and footer use the same values.
+- Papers: `status_kind` is `published` (mint pill) or `presented` (grey pill).
+- Data projects: `big` and `bigLabel` are the headline number; `aW` and `bW` are the two bar widths
+  (percent strings). `live` and `repo` are the two links.
+- Photo: `public/profile.webp` is a background-removed cutout. The glow, grid and fade around it are CSS
+  in `src/styles.css` (`.portrait*`). The heat overlay is illustrative and labelled as such.
+- CV: replace `public/resume.pdf` with your latest CV to update the Download CV button.

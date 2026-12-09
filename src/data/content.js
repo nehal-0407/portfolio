@@ -1,273 +1,299 @@
-// All site copy lives here. Edit this file to update content; components only render it.
-// Nothing in this file should be added unless it can be verified from the CV or from
-// information supplied by Neyamul directly.
+// All site copy lives here. Components only render this file.
+// Everything below comes from Neyamul's CV or from figures in his own project pages.
 
 export const person = {
   name: 'Neyamul Islam',
-  role: 'AI Researcher | Deep Learning Engineer',
-  eyebrow: 'AI Researcher · Deep Learning Engineer',
+  eyebrow: 'AI researcher · Data analyst',
   intro:
-    'Final-year Computer Science and Engineering student working at the intersection of Deep Learning, Explainable AI, Medical Imaging, Computer Vision, and Federated Learning.',
-  // Wording kept close to the CV summary.
+    'I build explainable deep-learning models for medical images, and turn public data into dashboards you can check.',
   about:
-    'I am a final-year Computer Science and Engineering student specializing in Deep Learning, Explainable AI (XAI), Medical Image Analysis, and Computer Vision. I am a first-author IEEE published researcher, and I am looking for research opportunities in AI and medical imaging.',
-  signals: ['Deep Learning', 'Medical Imaging', 'Explainable AI', 'Federated Learning'],
+    'I study how deep networks can be made checkable: hybrid CNNs and attention models for diagnostic images, trained across institutions with federated learning, with Grad-CAM, SHAP and LIME showing which pixels drove a prediction. Alongside the papers I build public-data analyses as interactive pages, each with a notebook behind it.',
+  looking: 'research assistant and data analyst roles',
+  chips: ['Research Assistant · LeCun Lab-BIB, AIRIL', 'KYAU CSE, graduated Dec 2026', 'Sirajganj, Bangladesh'],
 }
 
 export const links = {
   email: 'neyamul.nehal@gmail.com',
-  // WhatsApp: international format, digits only. Shown as +880 1738-062029.
   whatsappNumber: '8801738062029',
   whatsappDisplay: '+880 1738-062029',
-  whatsappMessage: "Hi Neyamul, I came across your portfolio and I'd like to connect.",
   github: 'https://github.com/nehal-0407',
   linkedin: 'https://linkedin.com/in/neyamul-islam-45b577404',
   scholar: 'https://scholar.google.com/citations?hl=en&user=FMlWyLoAAAAJ',
+  airil: 'https://www.airil.org/',
   cv: '/resume.pdf',
   cvDownloadName: 'Neyamul-Islam-CV.pdf',
+  coursera: 'https://lnkd.in/gBv7t-8C',
+}
+
+export const experience = {
+  role: 'Research Assistant',
+  lab: 'LeCun Lab-BIB',
+  org: 'Artificial Intelligence Research & Innovation Lab (AIRIL)',
 }
 
 export const education = {
   degree: 'B.Sc. in Computer Science and Engineering',
   institution: 'Khwaja Yunus Ali University',
-  // NOTE: the uploaded CV lists 3.53. 3.50 is the value supplied in the redesign brief.
-  // Keep this in sync with the CV before deploying.
   cgpa: '3.50 / 4',
-  years: '2022–2026',
+  years: 'July 2022 to December 2026',
 }
 
-export const interests = [
-  'Machine Learning',
-  'Federated Learning',
-  'Deep Learning',
-  'Computer Vision',
-  'AI in Medical Imaging',
-  'Data Analysis',
+export const stats = [
+  {
+    "n": "8",
+    "l": "conference papers"
+  },
+  {
+    "n": "2",
+    "l": "on IEEE Xplore"
+  },
+  {
+    "n": "7",
+    "l": "public-data projects"
+  },
+  {
+    "n": "3.50",
+    "l": "CGPA out of 4"
+  }
 ]
 
-export const skills = [
-  { group: 'Programming & frameworks', items: ['Python', 'Java', 'C', 'C++'] },
+export const threads = [
   {
-    group: 'Machine learning & AI',
-    items: [
-      'PyTorch',
-      'Computer Vision',
-      'CNN',
-      'Vision Transformers',
-      'Explainable AI',
-      'Grad-CAM',
-      'Federated Learning',
-      'Image Processing',
-    ],
+    "no": "Thread 01",
+    "title": "Explainable medical image classification",
+    "text": "Hybrid and attention-based CNNs for diagnostic images, paired with gradient attribution so a prediction can be checked against the regions that drove it. Applied to ovarian cancer images, chest X-rays and bean leaf disease.",
+    "methods": [
+      "Hybrid CNN",
+      "Attention",
+      "Grad-CAM",
+      "5-fold CV"
+    ]
   },
-  { group: 'Data handling & visualization', items: ['Pandas', 'NumPy', 'MySQL', 'Matplotlib'] },
-  { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Jupyter Notebook'] },
+  {
+    "no": "Thread 02",
+    "title": "Federated learning for medical imaging",
+    "text": "Training diagnostic models across separate data holders without pooling images, with explainability kept in the loop. Breast cancer, melanoma, kidney CT and brain tumor MRI.",
+    "methods": [
+      "Federated learning",
+      "EfficientNet-B0",
+      "CNN-GRU-Attention",
+      "SHAP",
+      "LIME",
+      "Grad-CAM++"
+    ]
+  },
+  {
+    "no": "Thread 03",
+    "title": "Public-data analytics",
+    "text": "Cleaning real datasets, testing a claim, and publishing the result as an interactive page with the notebook behind it. Finance, labour market, retail, telecom and HR.",
+    "methods": [
+      "pandas",
+      "SQL",
+      "Power BI",
+      "JavaScript"
+    ]
+  }
 ]
 
-// status: 'published' | 'accepted'
-// venue: null means the venue has not been supplied yet; it is simply not shown.
-export const publications = [
+export const papers = [
   {
-    id: 1,
-    title:
-      'OvFusionX-Net: An Explainable Hybrid Deep Learning Model for Early-Stage Ovarian Cancer Classification',
-    authorPosition: 'First author',
-    status: 'published',
-    statusLabel: 'Published in IEEE',
-    venue:
-      '2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN 2026)',
-    doi: 'https://doi.org/10.1109/QPAIN69676.2026.11546529',
-    summary:
-      'An explainable hybrid deep learning architecture for early-stage ovarian cancer detection, with Grad-CAM visualizations of the image regions behind each prediction.',
-    details: ['Reported classification accuracy: 98.48%.', 'Integrated Grad-CAM interpretability visualizations.'],
+    "pos": "First author",
+    "title": "OvFusionX-Net: An Explainable Deep Learning Model with Attention Mechanism for Early-Stage Ovarian Cancer Classification",
+    "venue": "IEEE, 2026 · QPAIN 2026",
+    "status": "IEEE Xplore",
+    "status_kind": "published"
   },
   {
-    id: 2,
-    title: 'BeanXNet: A Deep Hybrid CNN Approach for Bean Leaf Disease Classification with Explainable AI',
-    authorPosition: 'Second author',
-    status: 'published',
-    statusLabel: 'Published',
-    venue: null,
-    summary: null,
-    details: [],
+    "pos": "Second author",
+    "title": "BeanXNet: A Deep Hybrid CNN Approach for Bean Leaf Disease Classification with Explainable AI",
+    "venue": "IEEE, 2026",
+    "status": "IEEE Xplore",
+    "status_kind": "published"
   },
   {
-    id: 3,
-    title:
-      'HybridCNN: An Attention-Enhanced Explainable Deep Learning approach for Multi-Class Lung Disease Classification from Chest X-Ray Images',
-    authorPosition: 'First author',
-    status: 'accepted',
-    statusLabel: 'Accepted',
-    venue: null,
-    summary:
-      'An attention-enhanced deep learning framework for multi-class respiratory disease classification from chest X-ray images.',
-    details: ['Trained and evaluated with a 5-fold cross-validation pipeline.'],
+    "pos": "Third author",
+    "title": "ARAN: Attention-Residual Adaptive Network for Federated Melanoma Detection with Gradient-Based Explainability",
+    "venue": "IEICES 2026, Kyushu University, Japan",
+    "status": "Presented",
+    "status_kind": "presented"
   },
   {
-    id: 4,
-    title: 'Breast Cancer Classification via Federated CNN-GRU-Attention Learning with Explainability',
-    authorPosition: 'Fourth author',
-    status: 'accepted',
-    statusLabel: 'Accepted',
-    venue:
-      'The 12th International Exchange and Innovation Conference on Engineering & Sciences (IEICES 2026)',
-    summary:
-      'Built and optimized the deep learning pipeline for breast cancer classification in a federated setting.',
-    details: [
-      'Developed the federated CNN-GRU-Attention architecture.',
-      'Contributed to training, evaluation, and explainability analysis.',
-      'Analysed model performance with accuracy, F1-score, and AUC-ROC, and interpreted predictions with SHAP and LIME.',
-    ],
+    "pos": "First author",
+    "title": "HybridCNN: An Attention-Enhanced Explainable Deep Learning Approach for Multi-Class Lung Disease Classification from Chest X-Ray Images",
+    "venue": "ECCT 2026, Dhaka International University",
+    "status": "Presented",
+    "status_kind": "presented"
   },
   {
-    id: 5,
-    title:
-      'ARAN: Attention-Residual Adaptive Network for Federated Melanoma Detection with Gradient-Based Explainability',
-    authorPosition: 'Third author',
-    status: 'accepted',
-    statusLabel: 'Accepted',
-    venue:
-      'The 12th International Exchange and Innovation Conference on Engineering & Sciences (IEICES 2026)',
-    summary: 'Built the ARAN model for melanoma detection in a federated learning setting.',
-    details: [
-      'Contributed to model design: EfficientNet-B0 backbone, attention modules, loss optimization, and the explainability workflow.',
-      'Performed model training, validation, and performance benchmarking.',
-      'Carried out Grad-CAM++ and other XAI-based interpretation.',
-    ],
+    "pos": "Second author",
+    "title": "A Federated EfficientNet-B0 Framework for Interpretable and Privacy-Preserving Medical Image Classification Across Distributed Institutions",
+    "venue": "SPICSCON 2026, BAUET, Natore",
+    "status": "Presented",
+    "status_kind": "presented"
   },
   {
-    id: 6,
-    title:
-      'A Federated EfficientNet-B0 Framework for Interpretable and Privacy-Preserving Medical Image Classification Across Distributed Institutions',
-    authorPosition: 'Second author',
-    status: 'accepted',
-    statusLabel: 'Accepted',
-    venue:
-      'IEEE International Conference on Signal Processing, Information, Communication and Systems (SPICSCON 2026), Bangladesh Army University of Engineering and Technology',
-    summary: 'Developed the deep learning pipeline.',
-    details: [],
+    "pos": "Fourth author",
+    "title": "Breast Cancer Classification via Federated CNN-GRU-Attention Learning with Explainability",
+    "venue": "IEICES 2026, Kyushu University, Japan",
+    "status": "Presented",
+    "status_kind": "presented"
   },
+  {
+    "pos": "Third author",
+    "title": "Kidney-HybridXAI-Net: A Privacy-Preserving Hybrid CNN-Transformer Framework with Federated Learning and Explainable AI for CT-Based Kidney Disease Classification",
+    "venue": "IET SCS 2026, University of Bahrain",
+    "status": "Presented",
+    "status_kind": "presented"
+  },
+  {
+    "pos": "First author",
+    "title": "FedPlane: Federated Brain Tumor MRI Classification Under Real Acquisition-Plane Heterogeneity",
+    "venue": "IET SCS 2026, University of Bahrain",
+    "status": "Presented",
+    "status_kind": "presented"
+  }
 ]
 
-// Research threads that group the publications above. Each thread only restates
-// what the listed papers already contain, so nothing here adds new claims.
-export const researchThreads = [
+export const projects = [
   {
-    title: 'Explainable medical image classification',
-    text: 'Hybrid and attention-based CNNs for diagnostic imaging, paired with gradient-based attribution so a prediction can be checked against the image regions that drove it. Applied to ovarian cancer images and multi-class chest X-ray classification.',
-    methods: ['Hybrid CNN', 'Attention', 'Grad-CAM', '5-fold CV'],
-    papers: [1, 3],
+    "title": "Bangladesh Reserves Stress Test",
+    "stack": "Python · World Bank API · JS",
+    "big": "4.5 mo",
+    "bigLabel": "of import cover in 2025, down from 8.8 months in 2020",
+    "aLabel": "2020 cover",
+    "aW": "100%",
+    "bLabel": "2025 cover",
+    "bW": "51%",
+    "note": "A 32.24% export loss, the size of UNCTAD's LDC-graduation estimate, takes cover to 2.0 months. Sri Lanka hit 1.2 in 2022.",
+    "live": "https://neyamulnehal-code.github.io/bangladesh-dollar-engine/",
+    "repo": "https://github.com/neyamulnehal-code/bangladesh-dollar-engine"
   },
   {
-    title: 'Federated learning for medical imaging',
-    text: 'Training diagnostic models across separate data holders without pooling images, with explainability kept in the loop. Work covers breast cancer classification, melanoma detection, and medical image classification across distributed institutions.',
-    methods: ['Federated learning', 'EfficientNet-B0', 'CNN-GRU-Attention', 'SHAP', 'LIME', 'Grad-CAM++'],
-    papers: [4, 5, 6],
+    "title": "Bangladesh Job Market Skills",
+    "stack": "Python · pandas · JS",
+    "big": "5,549",
+    "bigLabel": "BDJobs ads analysed",
+    "aLabel": "English comms",
+    "aW": "52%",
+    "bLabel": "Data analysis",
+    "bW": "4%",
+    "note": "Data analysis appears in 3.5% of all ads but in 51.2% of the 41 data and analyst ads. 23.1% of ads that state a number accept one year of experience or less.",
+    "live": "https://neyamulnehal-code.github.io/bd-job-market/",
+    "repo": "https://github.com/neyamulnehal-code/bd-job-market"
   },
   {
-    title: 'Plant disease recognition',
-    text: 'Hybrid CNN classification of bean leaf disease with explainable AI, carrying the same interpretability approach outside medicine.',
-    methods: ['Hybrid CNN', 'Explainable AI'],
-    papers: [2],
+    "title": "Garment Factory Productivity",
+    "stack": "Python · scikit-learn · JS",
+    "big": "73%",
+    "bigLabel": "of 1,197 team-days met target",
+    "aLabel": "Sewing",
+    "aW": "83%",
+    "bLabel": "Finishing",
+    "bW": "60%",
+    "note": "A gradient boosting model for the target gap did not beat a simple baseline (MAE 0.093 against 0.089), and the page says so.",
+    "live": "https://neyamulnehal-code.github.io/garment-productivity/",
+    "repo": "https://github.com/neyamulnehal-code/garment-productivity"
   },
+  {
+    "title": "Online Retail RFM and Cohorts",
+    "stack": "Python · pandas · JS",
+    "big": "68.9%",
+    "bigLabel": "of revenue comes from Champions, 25.0% of customers",
+    "aLabel": "Share of revenue",
+    "aW": "69%",
+    "bLabel": "Share of customers",
+    "bW": "25%",
+    "note": "About 20% of customers return in month 1 and 17% in month 12. The at-risk group averages 367 days since its last order.",
+    "live": "https://neyamulnehal-code.github.io/online-retail-rfm/",
+    "repo": "https://github.com/neyamulnehal-code/online-retail-rfm"
+  },
+  {
+    "title": "Telco Customer Churn",
+    "stack": "Python · SQL · scikit-learn · JS",
+    "big": "42.7%",
+    "bigLabel": "churn on month-to-month contracts, against 2.8% on two-year",
+    "aLabel": "Month-to-month",
+    "aW": "43%",
+    "bLabel": "Two-year",
+    "bW": "3%",
+    "note": "Logistic regression, ROC-AUC 0.845; the 20% highest-risk customers hold 51% of churners. Public IBM sample, so a worked example.",
+    "live": "https://neyamulnehal-code.github.io/telco-churn/",
+    "repo": "https://github.com/neyamulnehal-code/telco-churn"
+  },
+  {
+    "title": "DeshiCart BD Sales and Profitability",
+    "stack": "JavaScript · Chart.js · Excel",
+    "big": "74%",
+    "bigLabel": "of revenue is Electronics, at a 7.5% margin",
+    "aLabel": "Fashion margin",
+    "aW": "33%",
+    "bLabel": "Electronics margin",
+    "bW": "8%",
+    "note": "Margin falls from 18.1% with no discount to 1.5% at 11 to 20% discount. 1,250 cleaned order lines, 2025.",
+    "live": "https://nehal-0407.github.io/DESHI-CART-BD/",
+    "repo": "https://github.com/nehal-0407/DESHI-CART-BD"
+  },
+  {
+    "title": "IBM HR Employee Attrition",
+    "stack": "Python · Power BI",
+    "big": "30.5%",
+    "bigLabel": "attrition among overtime workers, against 10.4% for the rest",
+    "aLabel": "Overtime",
+    "aW": "31%",
+    "bLabel": "No overtime",
+    "bW": "10%",
+    "note": "1,470 employees, 16.1% attrition overall. The lowest income quartile left at 29.3%, the highest at 10.3%. Sales representatives: 39.8%.",
+    "live": "https://github.com/nehal-0407/IBM-HR-Analytics-Employee-Attrition-Performance",
+    "repo": "https://github.com/nehal-0407/IBM-HR-Analytics-Employee-Attrition-Performance"
+  }
 ]
 
-export const conferences = [
+export const design = [
   {
-    name: '2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking',
-    short: 'IEEE QPAIN 2026',
-    host: 'Chittagong University of Engineering & Technology (CUET)',
-    role: 'Presenter',
+    "title": "Online Marketplace",
+    "role": "UI/UX designer and documentation lead",
+    "text": "Designed wireframes and interfaces for a full-stack marketplace and wrote the SRS and SDD."
   },
   {
-    name: 'International Conference on Electrical, Computer and Communication Technologies',
-    short: 'ECCT 2026',
-    host: 'Dhaka International University (DIU)',
-    role: 'Presented paper',
-  },
-  {
-    name: '2nd International Conference on Frontiers in Science: Innovation & Technology for Greener Industry',
-    short: '2nd ICFS:ITGI',
-    host: 'Bangladesh University of Engineering and Technology (BUET)',
-    role: 'Presenter',
-  },
-  {
-    name: 'International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure 2026',
-    short: 'PECCI 2026',
-    host: 'Pabna University of Science & Technology (PUST)',
-    role: 'Presenter',
-  },
+    "title": "KYAU Tuition App",
+    "role": "UI/UX designer",
+    "text": "Designed the interface of an app that connects university students with retake courses."
+  }
 ]
-
-// previewPdf: set to a path under /public (e.g. '/previews/ibm-hr-dashboard.pdf')
-// once the file is added. While null, a placeholder is shown instead of a link.
-export const featuredProjects = [
-  {
-    title: 'DESHI-CART BD',
-    subtitle: 'Sales & profitability analytics dashboard',
-    text: 'An interactive HTML dashboard for sales and profitability analysis. The data was cleaned and prepared in Python before being visualized.',
-    tools: ['Python', 'HTML'],
-    demo: 'https://nehal-0407.github.io/DESHI-CART-BD/',
-    repo: 'https://github.com/nehal-0407/DESHI-CART-BD',
-  },
-  {
-    title: 'IBM HR Analytics',
-    subtitle: 'Employee attrition & performance dashboard',
-    text: 'An HR analytics dashboard built in Power BI, with the source data cleaned and prepared in Python.',
-    tools: ['Power BI', 'Python'],
-    demo: null,
-    repo: 'https://github.com/nehal-0407/IBM-HR-Analytics-Employee-Attrition-Performance',
-    previewPdf: null,
-  },
-]
-
-export const otherProjects = [
-  {
-    title: 'KYAU Tuition App',
-    role: 'UI/UX designer',
-    text: 'Designed the UI/UX with clean typography, negative space, and short workflows that connect university students with retake courses.',
-    tools: [],
-    repo: null,
-  },
-  {
-    title: 'Online Marketplace',
-    role: 'UI/UX designer & documentation lead',
-    text: 'Designed user-centered wireframes and interfaces for a full-stack marketplace, prepared the SRS, SDD, and project documentation, and worked with the development team across the development lifecycle.',
-    tools: ['MongoDB', 'Express', 'React', 'Node.js'],
-    repo: 'https://github.com/nehal-0407/online-market-place',
-  },
-]
-
-export const specialization = {
-  title: 'Deep Learning for Healthcare Specialization',
-  provider: 'Coursera',
-  text: 'Completed the specialization, strengthening my understanding of health data analysis, neural network architectures, and deep learning applications in healthcare.',
-  courses: [
-    'Health Data Science Foundation',
-    'Deep Learning Methods for Healthcare',
-    'Advanced Deep Learning Methods for Healthcare',
-  ],
-  verify: 'https://lnkd.in/gBv7t-8C',
-}
 
 export const courses = [
-  { title: 'Data Science Fundamentals with Python and SQL Specialization', provider: 'Coursera' },
-  { title: 'Data Science and Machine Learning Zero to Mastery', provider: 'Skill Jobs BD' },
+  {
+    "title": "Deep Learning for Healthcare Specialization",
+    "by": "Coursera"
+  },
+  {
+    "title": "Data Science Fundamentals with Python and SQL",
+    "by": "Coursera"
+  },
+  {
+    "title": "Data Science and Machine Learning Zero to Mastery",
+    "by": "Skill Jobs BD"
+  },
+  {
+    "title": "Feature Engineering and Intro to AI Ethics",
+    "by": "Kaggle"
+  },
+  {
+    "title": "Excel Unlocked, two-day Microsoft Excel training",
+    "by": "PUST Data Science Club"
+  }
 ]
 
-export const achievements = [
-  'Intra Department Quiz Contest Champion',
-  'Best Performer, Workshop on Next-Gen Healthcare AI: Privacy-Preserving Smart Systems',
-  'Paper presenter, QPAIN 2026',
-  'Paper presenter, ECCT 2026',
-  'Participated in the National Hackathon',
+export const awards = [
+  "Best Performer, Workshop on Next-Gen Healthcare AI: Privacy-Preserving Smart Systems",
+  "Champion, Intra Department Quiz Contest",
+  "Participant, National Hackathon"
 ]
 
-export const nav = [
-  { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About' },
-  { id: 'research', label: 'Research' },
-  { id: 'engineering', label: 'Engineering' },
-  { id: 'credentials', label: 'Credentials' },
-  { id: 'contact', label: 'Contact' },
+export const activities = [
+  {
+    org: 'KYAU Computer Club',
+    roles: ['Media and Publicity Secretary', 'Organizing Secretary'],
+    period: 'November 2024 to December 2025',
+  },
 ]
