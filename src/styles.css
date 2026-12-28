@@ -140,3 +140,6 @@ a.card:hover { border-color: var(--mint); text-decoration: none; }
   html { scroll-behavior: auto; }
   .can-reveal .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+.facts { margin-top: 32px; }
+.facts .row { overflow-wrap: anywhere; }

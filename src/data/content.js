@@ -16,7 +16,7 @@ export const links = {
   email: 'neyamul.nehal@gmail.com',
   whatsappNumber: '8801738062029',
   whatsappDisplay: '+880 1738-062029',
-  github: 'https://github.com/nehal-0407',
+  github: 'https://github.com/neyamulnehal-code',
   linkedin: 'https://linkedin.com/in/neyamul-islam-45b577404',
   scholar: 'https://scholar.google.com/citations?hl=en&user=FMlWyLoAAAAJ',
   airil: 'https://www.airil.org/',
@@ -34,7 +34,7 @@ export const experience = {
 export const education = {
   degree: 'B.Sc. in Computer Science and Engineering',
   institution: 'Khwaja Yunus Ali University',
-  cgpa: '3.50 / 4',
+  cgpa: '3.54 / 4',
   years: 'July 2022 to December 2026',
 }
 
@@ -48,11 +48,11 @@ export const stats = [
     "l": "on IEEE Xplore"
   },
   {
-    "n": "7",
+    "n": "8",
     "l": "public-data projects"
   },
   {
-    "n": "3.50",
+    "n": "3.54",
     "l": "CGPA out of 4"
   }
 ]
@@ -155,6 +155,19 @@ export const papers = [
 ]
 
 export const projects = [
+  {
+    "title": "Can an AI Be Trusted as a Data Analyst in Bangladesh?",
+    "stack": "Python · Qwen · Phi · Kaggle",
+    "big": "25/30",
+    "bigLabel": "correct in Bangla after one fine-tuning round, up from 13/30",
+    "aLabel": "Before tuning",
+    "aW": "43%",
+    "bLabel": "After tuning",
+    "bW": "83%",
+    "note": "30 questions on World Bank data, asked in English, Bangla and Banglish. Test and training questions share wording, so this shows transfer to new figures only.",
+    "live": "https://neyamulnehal-code.github.io/ai-analyst-bangladesh/",
+    "repo": "https://github.com/neyamulnehal-code/ai-analyst-bangladesh"
+  },
   {
     "title": "Bangladesh Reserves Stress Test",
     "stack": "Python · World Bank API · JS",
@@ -295,5 +308,62 @@ export const activities = [
     org: 'KYAU Computer Club',
     roles: ['Media and Publicity Secretary', 'Organizing Secretary'],
     period: 'November 2024 to December 2025',
+  },
+]
+
+export const personal = [
+  ['Name', 'Neyamul Islam (Nehal)'],
+  ['Based in', 'Enayetpur, Sirajganj, Bangladesh'],
+  ['Languages', 'English, Bangla, Hindi'],
+  ['Email', 'neyamul.nehal@gmail.com'],
+  ['Phone', '+880 1738-062029'],
+]
+
+const school = 'Khwaja Yunus Ali Laboratory School and College · Rajshahi Board'
+export const schooling = [
+  { title: 'Higher Secondary Certificate, Science', detail: `${school} · 2019 to 2021 · GPA 4.82` },
+  { title: 'Secondary School Certificate, Science', detail: `${school} · 2017 to 2019 · GPA 4.50` },
+]
+
+export const interests = [
+  'Machine learning', 'Deep learning', 'AI in medical imaging', 'Federated learning', 'Computer vision', 'Data analysis',
+]
+
+export const conferences = [
+  'QPAIN 2026, CUET',
+  'ECCT 2026, Dhaka International University',
+  'ICFS:ITGI (2nd), BUET',
+  'Power, Electronics, Communications, Computing and Intelligent Infrastructure 2026, PUST',
+]
+
+export const techStack = [
+  { name: 'Programming languages', items: ['Python', 'Java', 'C', 'C++', 'JavaScript', 'SQL'] },
+  { name: 'Machine learning', items: ['PyTorch', 'scikit-learn', 'CNN', 'Vision Transformers', 'Computer Vision', 'Image Processing', 'Federated Learning'] },
+  { name: 'Explainable AI', items: ['Grad-CAM', 'Grad-CAM++', 'SHAP', 'LIME'] },
+  { name: 'Data and visualisation', items: ['pandas', 'NumPy', 'MySQL', 'Matplotlib', 'Power BI', 'Excel', 'Chart.js'] },
+  { name: 'Web, app and testing', items: ['Svelte', 'Supabase', 'PostgreSQL', 'Capacitor', 'Playwright', 'Vitest'] },
+  { name: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Jupyter Notebook', 'Kaggle'] },
+]
+
+export const software = [
+  {
+    title: 'Class Routine and Room Allocation System',
+    stack: 'Svelte · Supabase · Capacitor',
+    text: 'An installable website and Android app where department admins build the weekly routine and the system assigns a free room. Separate access for students, teachers, department admins and a super admin.',
+    big: '43/43',
+    bigLabel: 'unit tests passed, with 140 automated database checks and no mismatch',
+    note: 'On synthetic data with 24 sections, the new optimiser cut the weighted timetable penalty from 554 to a median of 233.5 (lower is better).',
+    url: 'https://kyau-class-routine.vercel.app',
+    link: 'Live app →',
+  },
+  {
+    title: 'SQA of ExamFlow, an online exam system',
+    stack: 'Next.js · PostgreSQL · Playwright · Vitest',
+    text: "Audited another developer's thesis project at the owner's request and merged the fixes through five pull requests.",
+    big: '9',
+    bigLabel: 'Playwright end-to-end tests added alongside the fixes',
+    note: 'Fixed sign-in limits and email confirmation, answers lost on submit, conflicting saves from two tabs and publishing race conditions. Added admin approval for new teachers and batch joins.',
+    url: 'https://github.com/maksiambyteemedia-byte/online-quiz/pulls?q=is%3Apr+is%3Amerged',
+    link: 'Merged pull requests →',
   },
 ]
