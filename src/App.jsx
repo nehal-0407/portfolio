@@ -1,5 +1,6 @@
 import {
   activities, awards, courses, design, education, experience, links, papers, person, projects, stats, threads,
+  conferences, interests, personal, schooling, software, techStack,
 } from './data/content'
 import useReveal from './hooks/useReveal'
 
@@ -34,9 +35,12 @@ export default function App() {
       <header className="nav">
         <a href="#top" className="brand">Neyamul<span>.</span>Islam</a>
         <nav aria-label="Primary" className="mono">
+          <a href="#about">About me</a>
+          <a href="#stack">Tech stack</a>
           <a href="#research">Research</a>
           <a href="#papers">Papers</a>
           <a href="#data">Data projects</a>
+          <a href="#software">Software &amp; SQA</a>
           <a href="#more">More</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -76,7 +80,7 @@ export default function App() {
           ))}
         </ul>
 
-        <Section id="about" label="01 / About" title="Explainable by design">
+        <Section id="about" label="01 / About me" title="Who I am">
           <div className="about">
             <p className="about-text">
               {person.about} I am looking for <strong>{person.looking}</strong>.
@@ -94,9 +98,45 @@ export default function App() {
               </div>
             </div>
           </div>
+          <div className="grid facts">
+            <div className="card">
+              <div className="mono label small">Personal details</div>
+              {personal.map(([k, v]) => (
+                <div key={k} className="row"><span className="muted">{k}:</span> {v}</div>
+              ))}
+            </div>
+            <div className="card">
+              <div className="mono label small">Before university</div>
+              {schooling.map((s) => (
+                <div key={s.title} className="row">
+                  <strong>{s.title}</strong>
+                  <div className="muted">{s.detail}</div>
+                </div>
+              ))}
+            </div>
+            <div className="card">
+              <div className="mono label small">Interests</div>
+              <div className="row">{interests.join(' · ')}</div>
+              <div className="mono label small">Conferences presented at</div>
+              {conferences.map((c) => <div key={c} className="row">{c}</div>)}
+            </div>
+          </div>
         </Section>
 
-        <Section id="research" label="02 / Research" title="Three research threads">
+        <Section id="stack" label="02 / Tech stack" title="What I work with">
+          <div className="grid">
+            {techStack.map((g) => (
+              <div key={g.name} className="card">
+                <h3 className="card-title sm">{g.name}</h3>
+                <ul className="chips tight">
+                  {g.items.map((t) => <li key={t} className="chip mono">{t}</li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="research" label="03 / Research" title="Three research threads">
           <div className="grid">
             {threads.map((t) => (
               <article key={t.no} className="card thread">
@@ -111,7 +151,7 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="papers" label="03 / Papers" title="Eight conference papers">
+        <Section id="papers" label="04 / Papers" title="Eight conference papers">
           <ol className="papers">
             {papers.map((p) => (
               <li key={p.title}>
@@ -126,10 +166,10 @@ export default function App() {
           </ol>
         </Section>
 
-        <Section id="data" label="04 / Data analysis" title="Seven projects, real data">
+        <Section id="data" label="05 / Data analysis" title="Eight projects, real data">
           <p className="muted lede">
-            Seven analyses on real public data. Each has a live page and a notebook, and each says where its
-            numbers come from and where the method falls short.
+            Eight analyses on real public data. Each has a live page or repository, and each says where its
+            numbers come from.
           </p>
           <div className="grid two">
             {projects.map((d) => (
@@ -162,7 +202,29 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="more" label="05 / Beyond the papers" title="Design, courses, activities and awards">
+        <Section id="software" label="06 / Software and testing" title="Built it, then tried to break it">
+          <div className="grid two">
+            {software.map((w) => (
+              <article key={w.title} className="card project">
+                <div className="project-head">
+                  <h3>{w.title}</h3>
+                  <span className="mono muted small">{w.stack}</span>
+                </div>
+                <p>{w.text}</p>
+                <div className="big-row">
+                  <span className="big">{w.big}</span>
+                  <span className="big-label">{w.bigLabel}</span>
+                </div>
+                <p className="muted note">{w.note}</p>
+                <div className="mono project-links">
+                  <Ext href={w.url}>{w.link}</Ext>
+                </div>
+              </article>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="more" label="07 / Beyond the papers" title="Design, courses, activities and awards">
           <div className="grid">
             <div className="card">
               <div className="mono label small">Software and design</div>
@@ -197,7 +259,7 @@ export default function App() {
           </div>
         </Section>
 
-        <Section id="contact" label="06 / Contact" title="Let's talk">
+        <Section id="contact" label="08 / Contact" title="Let's talk">
           <div className="contact">
             <div>
               <p className="contact-title">Looking for a research assistant or data analyst?</p>
